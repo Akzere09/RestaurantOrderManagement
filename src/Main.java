@@ -61,19 +61,22 @@ if (foundItem != null) {
 
         if (burger.getPrice() > pizza.getPrice()) {
             System.out.println("Burger is more expensive.");
-        } else {
+               } else {
             System.out.println("Pizza is more expensive.");
         }
+
+        // Demonstrating polymorphism
+        System.out.println("===== POLYMORPHISM =====");
+
+        FoodItem[] items = {
+                new MenuItem("Burger", 2500, "Fast Food"),
+                new Drink("Cola", 700, "Drinks")
+        };
+
+        for (FoodItem item : items) {
+            item.displayInfo();
+            System.out.println("----------------");
+        }
     }
-// Demonstrating polymorphism
-System.out.println("===== POLYMORPHISM =====");
+}
 
-FoodItem[] items = {
-    new MenuItem("Burger", 2500, "Fast Food"),
-    new Drink("Cola", 700, "Drinks")
-};
-
-for (FoodItem item : items) {
-    item.displayInfo();
-    System.out.println("----------------");
-}}
