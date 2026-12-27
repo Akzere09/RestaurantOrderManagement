@@ -55,4 +55,15 @@ for (MenuItem item : sortedMenu) {
             System.out.println("Pizza is more expensive.");
         }
     }
-}
+// Demonstrating polymorphism
+System.out.println("===== POLYMORPHISM =====");
+
+FoodItem[] items = {
+    new MenuItem("Burger", 2500, "Fast Food"),
+    new Drink("Cola", 700, "Drinks")
+};
+
+for (FoodItem item : items) {
+    item.displayInfo();
+    System.out.println("----------------");
+}}
