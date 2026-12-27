@@ -1,39 +1,35 @@
 # Restaurant Order Management System
 
-## Project Description
-This is a Java project developed for Assignment 1. It represents a simple Restaurant Order Management System.
+## Assignment 2 – Object-Oriented Programming
 
-The program allows users to manage restaurant menu items, create customer orders, calculate order totals, and display restaurant information.
+### Project Description
+This project is a Restaurant Order Management System developed using Java. It helps manage restaurant menu items, customer orders, and basic restaurant operations.
 
-## Project Structure
+### Classes
+- **FoodItem** – abstract parent class for menu items.
+- **MenuItem** – represents food items.
+- **Drink** – represents drinks.
+- **Order** – stores customer order information and calculates the total price.
+- **Restaurant** – manages the menu and orders.
+- **Main** – runs the application and demonstrates its functionality.
 
-The project consists of four Java classes:
+### OOP Concepts
+- **Abstraction** – implemented using the abstract `FoodItem` class.
+- **Encapsulation** – implemented using private fields and public getters and setters.
+- **Inheritance** – `MenuItem` and `Drink` extend `FoodItem`.
+- **Polymorphism** – demonstrated by overriding the `displayInfo()` method.
 
-- **Main.java** – The main class that runs the program and creates sample menu items and orders.
-- **MenuItem.java** – Represents menu items with a name, price, and category.
-- **Order.java** – Represents customer orders and calculates the total price.
-- **Restaurant.java** – Manages restaurant information, menu items, and customer orders.
+### Additional Features
+- Search menu items by name.
+- Filter menu items by category.
+- Sort menu items by price.
+- Calculate order totals.
+- Override `toString()`, `equals()`, and `hashCode()`.
 
-## Features
-
-- Create restaurant menu items.
-- Store item names, prices, and categories.
-- Create customer orders.
-- Calculate the total cost of orders.
-- Display restaurant menus and orders.
-- Compare prices between menu items.
-
-## Technologies Used
-
+### Technologies
 - Java
-- IntelliJ IDEA
-- Git
+- Object-Oriented Programming
 - GitHub
 
-## Author
-
-Akzere09
-
-## Assignment
-
-Assignment 1 – Restaurant Order Management System
+### How to Run
+Run the `Main.java` file to start the application.
