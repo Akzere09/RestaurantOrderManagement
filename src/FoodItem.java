@@ -35,4 +35,26 @@ public abstract class FoodItem {
     }
 
     public abstract void displayInfo();
+@Override
+public String toString() {
+    return "FoodItem{name='" + name +
+            "', price=" + price +
+            ", category='" + category + "'}";
 }
+
+@Override
+public boolean equals(Object obj) {
+    if (this == obj) return true;
+    if (obj == null || getClass() != obj.getClass()) return false;
+
+    FoodItem foodItem = (FoodItem) obj;
+
+    return Double.compare(price, foodItem.price) == 0
+            && name.equals(foodItem.name)
+            && category.equals(foodItem.category);
+}
+
+@Override
+public int hashCode() {
+    return java.util.Objects.hash(name, price, category);
+}}
