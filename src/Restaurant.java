@@ -65,4 +65,54 @@ public class Restaurant {
             System.out.println("----------------");
         }
     }
+
+// Search menu item by name
+public MenuItem searchByName(String name) {
+    for (MenuItem item : menu) {
+        if (item.getName().equalsIgnoreCase(name)) {
+            return item;
+        }
+    }
+    return null;
+}
+
+// Filter menu items by category
+public MenuItem[] filterByCategory(String category) {
+    int count = 0;
+
+    for (MenuItem item : menu) {
+        if (item.getCategory().equalsIgnoreCase(category)) {
+            count++;
+        }
+    }
+
+    MenuItem[] result = new MenuItem[count];
+    int index = 0;
+
+    for (MenuItem item : menu) {
+        if (item.getCategory().equalsIgnoreCase(category)) {
+            result[index] = item;
+            index++;
+        }
+    }
+
+    return result;
+}
+
+// Sort menu items by price
+public MenuItem[] sortByPrice() {
+    MenuItem[] sorted = menu.clone();
+
+    for (int i = 0; i < sorted.length - 1; i++) {
+        for (int j = 0; j < sorted.length - i - 1; j++) {
+            if (sorted[j].getPrice() > sorted[j + 1].getPrice()) {
+                MenuItem temp = sorted[j];
+                sorted[j] = sorted[j + 1];
+                sorted[j + 1] = temp;
+            }
+        }
+    }
+
+    return sorted;
+}
 }
