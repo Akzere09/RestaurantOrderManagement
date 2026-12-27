@@ -28,7 +28,22 @@ public class Main {
         System.out.println("===== AITU RESTAURANT =====");
 
         restaurant.displayMenu();
+        
+// Filter menu by category
+System.out.println("===== FILTER BY CATEGORY =====");
+MenuItem[] italianFood = restaurant.filterByCategory("Italian Food");
 
+for (MenuItem item : italianFood) {
+    item.displayInfo();
+}
+
+// Sort menu by price
+System.out.println("===== MENU SORTED BY PRICE =====");
+MenuItem[] sortedMenu = restaurant.sortByPrice();
+
+for (MenuItem item : sortedMenu) {
+    item.displayInfo();
+}
         restaurant.displayOrders();
 
         // Compare prices
