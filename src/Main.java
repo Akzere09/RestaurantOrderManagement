@@ -44,6 +44,16 @@ MenuItem[] sortedMenu = restaurant.sortByPrice();
 for (MenuItem item : sortedMenu) {
     item.displayInfo();
 }
+        // Search menu item by name
+System.out.println("===== SEARCH BY NAME =====");
+
+MenuItem foundItem = restaurant.searchByName("Pizza");
+
+if (foundItem != null) {
+    foundItem.displayInfo();
+} else {
+    System.out.println("Item not found.");
+}
         restaurant.displayOrders();
 
         // Compare prices
