@@ -1,39 +1,13 @@
-public class MenuItem {
-
-    private String name;
-    private double price;
-    private String category;
+public class MenuItem extends FoodItem {
 
     public MenuItem(String name, double price, String category) {
-        this.name = name;
-        this.price = price;
-        this.category = category;
-    }
-    public String getName() {
-        return name;
+        super(name, price, category);
     }
 
-    public double getPrice() {
-        return price;
-    }
-
-    public String getCategory() {
-        return category;
-    }
-        public void setName(String name) {
-            this.name = name;
-        }
-
-        public void setPrice(double price) {
-            this.price = price;
-        }
-
-        public void setCategory(String category) {
-            this.category = category;
-        }
+    @Override
     public void displayInfo() {
-        System.out.println("Name: " + name);
-        System.out.println("Price: " + price + " KZT");
-        System.out.println("Category: " + category);
+        System.out.println("Menu Item: " + getName());
+        System.out.println("Price: " + getPrice() + " KZT");
+        System.out.println("Category: " + getCategory());
     }
 }
