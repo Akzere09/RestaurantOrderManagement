@@ -52,4 +52,26 @@ public class Order {
         System.out.println("Quantity: " + quantity);
         System.out.println("Total: " + calculateTotal() + " KZT");
     }
+    @Override
+    public String toString() {
+        return "Order ID: " + orderId
+                + ", Customer: " + customerName
+                + ", Item: " + item.getName()
+                + ", Quantity: " + quantity
+                + ", Total: " + calculateTotal();
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) return true;
+        if (!(obj instanceof Order)) return false;
+
+        Order other = (Order) obj;
+        return orderId == other.orderId;
+    }
+
+    @Override
+    public int hashCode() {
+        return java.util.Objects.hash(orderId);
+    }
 }
