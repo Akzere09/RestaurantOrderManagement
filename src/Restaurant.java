@@ -38,9 +38,10 @@ public class Restaurant {
     public void setMenu(MenuItem[] menu) {
         this.menu = menu;
     }
-    public void setOrders(Order[] orders) {
-        this.orders = orders;
-    }
+   public void setOrders(Order[] orders) {
+    this.orders = orders;
+    this.orderCount = orders.length;
+}
     public void addOrder(Order order) {
         if (orderCount < orders.length) {
             orders[orderCount] = order;
